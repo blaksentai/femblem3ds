@@ -1,0 +1,103 @@
+{
+ "storeInfo": {
+  "title": "Awakening 5e",
+  "author": "Awakening 5e 3DS port",
+  "description": "D&D 5e rules for Fire Emblem Awakening",
+  "url": "https://raw.githubusercontent.com/blaksentai/femblem3ds/main/fe5e.unistore",
+  "file": "fe5e.unistore",
+  "version": 3,
+  "revision": 1
+ },
+ "storeContent": [
+  {
+   "info": {
+    "title": "Awakening 5e: Combat",
+    "author": "deyamaki (mod), 3DS port",
+    "version": "1.0.0",
+    "last_updated": "2026-12-27 at 06:18 (UTC)",
+    "releasenotes": "First 3DS release",
+    "description": "D&D 5e dice combat. Normal turns, movement and camera. New 3DS only. Needs Luma3DS with the plugin loader on and your own USA copy of the game.",
+    "license": "Unlicense",
+    "llm_generation": "yes",
+    "category": [
+     "game-mod"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "title_ids": [
+     "00040000000A0500"
+    ],
+    "installed_files": [
+     "sdmc:/luma/plugins/00040000000A0500/fe-awakening-5e.3gx"
+    ]
+   },
+   "Install": {
+    "size": "602 KiB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/blaksentai/femblem3ds/main/fe-awakening-5e-combat-bb8acf3b.3gx",
+      "output": "sdmc:/luma/plugins/00040000000A0500/fe-awakening-5e.3gx",
+      "message": "Downloading Awakening 5e: Combat..."
+     }
+    ]
+   },
+   "Remove": {
+    "size": "",
+    "script": [
+     {
+      "type": "deleteFile",
+      "file": "sdmc:/luma/plugins/00040000000A0500/fe-awakening-5e.3gx",
+      "message": "Removing the mod..."
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "title": "Awakening 5e: Full",
+    "author": "deyamaki (mod), 3DS port",
+    "version": "1.0.0",
+    "last_updated": "2026-12-27 at 06:18 (UTC)",
+    "releasenotes": "First 3DS release",
+    "description": "Dice combat plus initiative order, actions and free movement. New 3DS only. Needs Luma3DS with the plugin loader on and your own USA copy of the game.",
+    "license": "Unlicense",
+    "llm_generation": "yes",
+    "category": [
+     "game-mod"
+    ],
+    "console": [
+     "3DS"
+    ],
+    "title_ids": [
+     "00040000000A0500"
+    ],
+    "installed_files": [
+     "sdmc:/luma/plugins/00040000000A0500/fe-awakening-5e.3gx"
+    ]
+   },
+   "Install": {
+    "size": "601 KiB",
+    "script": [
+     {
+      "type": "downloadFile",
+      "file": "https://raw.githubusercontent.com/blaksentai/femblem3ds/main/fe-awakening-5e-full-47777ca5.3gx",
+      "output": "sdmc:/luma/plugins/00040000000A0500/fe-awakening-5e.3gx",
+      "message": "Downloading Awakening 5e: Full..."
+     }
+    ]
+   },
+   "Remove": {
+    "size": "",
+    "script": [
+     {
+      "type": "deleteFile",
+      "file": "sdmc:/luma/plugins/00040000000A0500/fe-awakening-5e.3gx",
+      "message": "Removing the mod..."
+     }
+    ]
+   }
+  }
+ ]
+}
