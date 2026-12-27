@@ -15,6 +15,11 @@ D&D 5e style rules (d20 against AC, damage dice, advantage) for Fire Emblem Awak
 
 New versions show up as updates in Universal-Updater. To uninstall, use **Remove** there.
 
+## Status
+- **Combat**: starts and shows 5e combat on a real New 3DS (opening battle). A full playthrough has not been tested.
+- **Full**: tested only in a PC emulator so far, not on a real 3DS.
+- Version 1.0.0 failed with "Outdated plugin loader". Use 1.0.1 or later.
+
 ## Not included yet
 C-stick camera, settings file, HD textures.
 
